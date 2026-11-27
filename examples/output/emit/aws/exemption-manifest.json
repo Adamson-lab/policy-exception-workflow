@@ -1,0 +1,23 @@
+{
+  "config_rule_exclusions": {
+    "s3-bucket-level-public-access-prohibited": [
+      {
+        "exception_id": "EXC-2026-0006",
+        "resource": "arn:aws:s3:::acme-marketing-static",
+        "expires_at": "2026-12-01T09:00:00Z",
+        "tier": "MEDIUM"
+      }
+    ]
+  },
+  "scp_condition_hints": {
+    "s3-bucket-level-public-access-prohibited": {
+      "Condition": {
+        "ArnNotLike": {
+          "aws:ResourceArn": [
+            "arn:aws:s3:::acme-marketing-static"
+          ]
+        }
+      }
+    }
+  }
+}

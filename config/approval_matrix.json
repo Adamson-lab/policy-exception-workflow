@@ -1,0 +1,17 @@
+{
+  "tiers": {
+    "LOW":      {"min_score": 0,  "max_days": 180, "max_renewals": 3, "requires_compensating_controls": false,
+                 "roles": ["owner_manager"]},
+    "MEDIUM":   {"min_score": 25, "max_days": 90,  "max_renewals": 2, "requires_compensating_controls": true,
+                 "roles": ["owner_manager", "security_architect"]},
+    "HIGH":     {"min_score": 50, "max_days": 45,  "max_renewals": 1, "requires_compensating_controls": true,
+                 "roles": ["owner_manager", "security_architect", "risk_officer"]},
+    "CRITICAL": {"min_score": 75, "max_days": 14,  "max_renewals": 0, "requires_compensating_controls": true,
+                 "roles": ["owner_manager", "security_architect", "risk_officer", "ciso"]}
+  },
+  "revoke_roles": ["security_architect", "risk_officer", "ciso"],
+  "close_roles": ["owner_manager", "security_architect"],
+  "review_sla_days": 10,
+  "expiry_warning_days": [30, 14, 7, 1],
+  "renewal_grace_days": 7
+}

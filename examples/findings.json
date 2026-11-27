@@ -1,0 +1,7 @@
+[
+  {"policy_id": "AWS-S3-001",  "scope": "arn:aws:s3:::acme-marketing-static/index.html"},
+  {"policy_id": "AWS-S3-001",  "scope": "arn:aws:s3:::acme-customer-exports"},
+  {"policy_id": "AZ-NET-002",  "scope": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/rg-vendor-access/providers/Microsoft.Network/networkSecurityGroups/nsg-jump"},
+  {"policy_id": "GCP-IAM-001", "scope": "projects/partner-integration-prod"},
+  {"policy_id": "ALL-TAG-001", "scope": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-legacy-dev/providers/Microsoft.Compute/virtualMachines/vm1"}
+]

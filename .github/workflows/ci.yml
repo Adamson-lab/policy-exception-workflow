@@ -1,0 +1,32 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+        env:
+          PYTHONPATH: src
+      - name: Demo end to end, then verify the audit chain
+        run: |
+          python -m exceptionflow demo --out demo-run
+          python -m exceptionflow --store demo-run/data verify
+        env:
+          PYTHONPATH: src
+      - name: Gate demo (expect failure exit code 1 for uncovered findings)
+        run: |
+          set +e
+          python -m exceptionflow --store demo-run/data --now 2026-11-27T10:00:00Z gate --findings examples/findings.json
+          test $? -eq 1
+        env:
+          PYTHONPATH: src

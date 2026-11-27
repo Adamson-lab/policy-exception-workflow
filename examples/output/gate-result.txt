@@ -1,0 +1,5 @@
+PASS  AWS-S3-001   arn:aws:s3:::acme-marketing-static/index.html  (covered by EXC-2026-0006)
+PASS  ALL-TAG-001  /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-legacy-dev/providers/Microsoft.Compute/virtualMachines/vm1  (covered by EXC-2026-0004)
+FAIL  AWS-S3-001   arn:aws:s3:::acme-customer-exports  (no active exception)
+FAIL  AZ-NET-002   /subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/rg-vendor-access/providers/Microsoft.Network/networkSecurityGroups/nsg-jump  (no active exception)
+FAIL  GCP-IAM-001  projects/partner-integration-prod  (no active exception)

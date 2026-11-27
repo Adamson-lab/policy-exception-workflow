@@ -1,0 +1,28 @@
+{
+  "exceptions": [
+    {
+      "id": "EXC-2026-0004",
+      "policy_id": "ALL-TAG-001",
+      "scope": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-legacy-dev",
+      "cloud": "azure",
+      "expires_at": "2026-12-31T09:00:00Z",
+      "tier": "LOW"
+    },
+    {
+      "id": "EXC-2026-0006",
+      "policy_id": "AWS-S3-001",
+      "scope": "arn:aws:s3:::acme-marketing-static",
+      "cloud": "aws",
+      "expires_at": "2026-12-01T09:00:00Z",
+      "tier": "MEDIUM"
+    },
+    {
+      "id": "EXC-2026-0007",
+      "policy_id": "GCP-LOC-003",
+      "scope": "folders/ml-research",
+      "cloud": "gcp",
+      "expires_at": "2027-01-12T09:00:00Z",
+      "tier": "LOW"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_comment": "Demo directory. In production, resolve roles from your IdP (Entra ID / Okta groups) instead of this file.",
+  "people": {
+    "sofia.reyes":   ["security_architect"],
+    "tunde.bello":   ["security_architect"],
+    "grace.okafor":  ["risk_officer"],
+    "marcus.lindqvist": ["risk_officer"],
+    "helen.park":    ["ciso"]
+  }
+}

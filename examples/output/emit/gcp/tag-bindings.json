@@ -1,0 +1,16 @@
+[
+  {
+    "exception_id": "EXC-2026-0007",
+    "constraint": "constraints/gcp.resourceLocations",
+    "tag_key": "exceptions/exception-id",
+    "tag_value": "EXC-2026-0007",
+    "bind_to": "folders/ml-research",
+    "org_policy_rule": {
+      "condition": {
+        "expression": "resource.matchTag('exceptions/exception-id', 'EXC-2026-0007')"
+      },
+      "enforce": false
+    },
+    "remove_binding_after": "2027-01-12T09:00:00Z"
+  }
+]

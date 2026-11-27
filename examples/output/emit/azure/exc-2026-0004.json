@@ -1,0 +1,18 @@
+{
+  "type": "Microsoft.Authorization/policyExemptions",
+  "apiVersion": "2022-07-01-preview",
+  "name": "exc-2026-0004",
+  "scope": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-legacy-dev",
+  "properties": {
+    "policyAssignmentId": "tagging.required_tags",
+    "exemptionCategory": "Waiver",
+    "displayName": "EXC-2026-0004: Mandatory ownership and cost-centre tags",
+    "description": "EXC-2026-0004 | LOW | owner mgr.david | remediation: Delete resource group after the December freeze.",
+    "expiresOn": "2026-12-31T09:00:00Z",
+    "metadata": {
+      "exceptionId": "EXC-2026-0004",
+      "tier": "LOW",
+      "requester": "dev.noor"
+    }
+  }
+}

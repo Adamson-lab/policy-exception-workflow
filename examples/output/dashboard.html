@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Policy Exception Dashboard 2026-11-27</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#14181f;--muted:#5d6675;--line:#dfe3ea;--accent:#3d6fd6;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1319;--card:#171d26;--fg:#e8ecf2;--muted:#9aa5b5;--line:#2a3340;--accent:#6b97f2;color-scheme:dark}}
+body{margin:0;font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);padding:24px}
+h1{margin:0 0 4px;font-size:22px} .muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi b{font-size:30px;display:block} .row{display:flex;align-items:center;gap:8px;margin:6px 0}
+.lbl{width:84px;color:var(--muted)} .bar{flex:1;height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%} table{width:100%;border-collapse:collapse} th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);font-size:13px}
+.wrap{overflow-x:auto} .pill{color:#fff;border-radius:10px;padding:1px 9px;font-size:12px} code{font-size:12px}
+.ok{color:#3b9c6e} .bad{color:#c9362f}
+</style></head><body>
+<h1>Policy Exception Dashboard</h1><div class="muted">As of 2026-11-27 &middot; audit chain
+<span class="ok">intact</span></div>
+<div class="grid">
+<div class="card kpi"><span class="muted">Active exceptions</span><b>3</b></div>
+<div class="card kpi"><span class="muted">Approval rate</span><b>87.5%</b></div>
+<div class="card kpi"><span class="muted">Mean days to approve</span><b>1.7</b></div>
+<div class="card kpi"><span class="muted">Expiring soon</span><b>1</b></div>
+</div>
+<div class="grid">
+<div class="card"><h3>Active by risk tier</h3><div class="row"><span class="lbl">LOW</span><span class="bar"><i style="width:67%;background:#3b9c6e"></i></span><b>2</b></div><div class="row"><span class="lbl">MEDIUM</span><span class="bar"><i style="width:33%;background:#d6a21f"></i></span><b>1</b></div></div>
+<div class="card"><h3>Active by cloud</h3><div class="row"><span class="lbl">azure</span><span class="bar"><i style="width:33%;background:var(--accent)"></i></span><b>1</b></div><div class="row"><span class="lbl">aws</span><span class="bar"><i style="width:33%;background:var(--accent)"></i></span><b>1</b></div><div class="row"><span class="lbl">gcp</span><span class="bar"><i style="width:33%;background:var(--accent)"></i></span><b>1</b></div></div>
+<div class="card"><h3>All requests by state</h3><div class="row"><span class="lbl">ACTIVE</span><span class="bar"><i style="width:27%;background:var(--accent)"></i></span><b>3</b></div><div class="row"><span class="lbl">CLOSED</span><span class="bar"><i style="width:18%;background:var(--accent)"></i></span><b>2</b></div><div class="row"><span class="lbl">EXPIRED</span><span class="bar"><i style="width:9%;background:var(--accent)"></i></span><b>1</b></div><div class="row"><span class="lbl">REVOKED</span><span class="bar"><i style="width:9%;background:var(--accent)"></i></span><b>1</b></div><div class="row"><span class="lbl">REJECTED</span><span class="bar"><i style="width:9%;background:var(--accent)"></i></span><b>1</b></div><div class="row"><span class="lbl">IN_REVIEW</span><span class="bar"><i style="width:9%;background:var(--accent)"></i></span><b>1</b></div><div class="row"><span class="lbl">DRAFT</span><span class="bar"><i style="width:9%;background:var(--accent)"></i></span><b>1</b></div><div class="row"><span class="lbl">WITHDRAWN</span><span class="bar"><i style="width:9%;background:var(--accent)"></i></span><b>1</b></div></div>
+<div class="card"><h3>Needs attention</h3><ul><li><b>EXC-2026-0006</b> expires in 4.0 days</li><li><b>EXC-2026-0009</b> stuck in review 16 days</li></ul></div>
+</div>
+<div class="card wrap"><h3>Active register</h3><table><thead><tr><th>ID</th><th>Tier</th><th>Score</th><th>Policy</th><th>Scope</th><th>Owner</th><th>Expires</th></tr></thead><tbody><tr><td>EXC-2026-0006</td><td><span class='pill' style='background:#d6a21f'>MEDIUM</span></td><td>42</td><td>AWS-S3-001</td><td><code>arn:aws:s3:::acme-marketing-static</code></td><td>mgr.david</td><td>2026-12-01</td></tr><tr><td>EXC-2026-0004</td><td><span class='pill' style='background:#3b9c6e'>LOW</span></td><td>3</td><td>ALL-TAG-001</td><td><code>/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-legacy-dev</code></td><td>mgr.david</td><td>2026-12-31</td></tr><tr><td>EXC-2026-0007</td><td><span class='pill' style='background:#3b9c6e'>LOW</span></td><td>18</td><td>GCP-LOC-003</td><td><code>folders/ml-research</code></td><td>mgr.sven</td><td>2027-01-12</td></tr></tbody></table></div>
+</body></html>
